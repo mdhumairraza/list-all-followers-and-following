@@ -15,38 +15,10 @@
 | Md Humair Raza | Java Backend Developer 
 || Spring Boot || MYSQL || AWS || JS | [https://mdhumairraza.github.io/](https://https://mdhumairraza.github.io/) | Patna, Bihar | - |
 
-## Followers <kbd>321</kbd>
+## Followers <kbd>316</kbd>
 
 <table>
   <tr>
-    <td width="150" align="center">
-      <a href="https://github.com/fernandorototech">
-        <img src="https://avatars.githubusercontent.com/u/356884002?v=4" width="50" />
-        <br />
-        fernandorototech
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/matrizsistemas18">
-        <img src="https://avatars.githubusercontent.com/u/349165492?v=4" width="50" />
-        <br />
-        matrizsistemas18
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/agenciabesouro">
-        <img src="https://avatars.githubusercontent.com/u/348744769?v=4" width="50" />
-        <br />
-        agenciabesouro
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/pivotecia">
-        <img src="https://avatars.githubusercontent.com/u/345920645?v=4" width="50" />
-        <br />
-        pivotecia
-      </a>
-    </td>
     <td width="150" align="center">
       <a href="https://github.com/sphinxzerd">
         <img src="https://avatars.githubusercontent.com/u/228416926?v=4" width="50" />
@@ -54,7 +26,6 @@
         sphinxzerd
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/uhsr">
         <img src="https://avatars.githubusercontent.com/u/220242888?v=4" width="50" />
@@ -83,6 +54,7 @@
         SaiNithin832
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/shafiqul677">
         <img src="https://avatars.githubusercontent.com/u/162604264?v=4" width="50" />
@@ -90,7 +62,6 @@
         shafiqul677
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/lakmapuryogesh">
         <img src="https://avatars.githubusercontent.com/u/161192264?v=4" width="50" />
@@ -119,6 +90,7 @@
         PeetlaMahesh123
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Samprit74">
         <img src="https://avatars.githubusercontent.com/u/143952230?v=4" width="50" />
@@ -126,7 +98,6 @@
         Samprit74
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/D4Fi">
         <img src="https://avatars.githubusercontent.com/u/139288494?v=4" width="50" />
@@ -155,6 +126,7 @@
         KaioMuniz
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Emptyme21">
         <img src="https://avatars.githubusercontent.com/u/134341739?v=4" width="50" />
@@ -162,7 +134,6 @@
         Emptyme21
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/elite390497">
         <img src="https://avatars.githubusercontent.com/u/134191199?v=4" width="50" />
@@ -191,6 +162,7 @@
         pengads001
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/L1QU3D">
         <img src="https://avatars.githubusercontent.com/u/129012511?v=4" width="50" />
@@ -198,7 +170,6 @@
         L1QU3D
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/codetechie-G">
         <img src="https://avatars.githubusercontent.com/u/128985647?v=4" width="50" />
@@ -227,6 +198,7 @@
         LauJunMingX
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/RamonLarcherRibeiro">
         <img src="https://avatars.githubusercontent.com/u/127141288?v=4" width="50" />
@@ -234,7 +206,6 @@
         RamonLarcherRibeiro
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Zqfd">
         <img src="https://avatars.githubusercontent.com/u/126873130?v=4" width="50" />
@@ -263,6 +234,7 @@
         hanaebadad
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Linamohamed89">
         <img src="https://avatars.githubusercontent.com/u/124813928?v=4" width="50" />
@@ -270,7 +242,6 @@
         Linamohamed89
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/jankipmehta">
         <img src="https://avatars.githubusercontent.com/u/124557437?v=4" width="50" />
@@ -299,6 +270,7 @@
         superstarlancer
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Vasilbr">
         <img src="https://avatars.githubusercontent.com/u/123585287?v=4" width="50" />
@@ -306,7 +278,6 @@
         Vasilbr
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/IsaacHoreb">
         <img src="https://avatars.githubusercontent.com/u/122953573?v=4" width="50" />
@@ -335,6 +306,7 @@
         speedspeedo
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/superdev9082">
         <img src="https://avatars.githubusercontent.com/u/122127665?v=4" width="50" />
@@ -342,7 +314,6 @@
         superdev9082
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/mikdat77">
         <img src="https://avatars.githubusercontent.com/u/122115368?v=4" width="50" />
@@ -371,6 +342,7 @@
         wisamosman
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/kahangahanga">
         <img src="https://avatars.githubusercontent.com/u/121102703?v=4" width="50" />
@@ -378,7 +350,6 @@
         kahangahanga
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/raffaveloso">
         <img src="https://avatars.githubusercontent.com/u/121068498?v=4" width="50" />
@@ -407,6 +378,7 @@
         ZAK91
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Aneal07">
         <img src="https://avatars.githubusercontent.com/u/120375605?v=4" width="50" />
@@ -414,7 +386,6 @@
         Aneal07
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/rahuloraj">
         <img src="https://avatars.githubusercontent.com/u/119727688?v=4" width="50" />
@@ -443,6 +414,7 @@
         CodeChamp1011
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/smyrduran3535">
         <img src="https://avatars.githubusercontent.com/u/117444554?v=4" width="50" />
@@ -450,7 +422,6 @@
         smyrduran3535
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/NigarNazar">
         <img src="https://avatars.githubusercontent.com/u/116510244?v=4" width="50" />
@@ -479,6 +450,7 @@
         sachitsingh777
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/akshay7745">
         <img src="https://avatars.githubusercontent.com/u/115461341?v=4" width="50" />
@@ -486,7 +458,6 @@
         akshay7745
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/shashanksb17">
         <img src="https://avatars.githubusercontent.com/u/115460379?v=4" width="50" />
@@ -515,6 +486,7 @@
         codinghemp
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/nikhiljangra0954">
         <img src="https://avatars.githubusercontent.com/u/114161576?v=4" width="50" />
@@ -522,7 +494,6 @@
         nikhiljangra0954
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/loranYousef">
         <img src="https://avatars.githubusercontent.com/u/113938756?v=4" width="50" />
@@ -551,6 +522,7 @@
         Chetan-bhagat
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Soumit-Das">
         <img src="https://avatars.githubusercontent.com/u/113409975?v=4" width="50" />
@@ -558,7 +530,6 @@
         Soumit-Das
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/KelvinHawks">
         <img src="https://avatars.githubusercontent.com/u/113194809?v=4" width="50" />
@@ -587,6 +558,7 @@
         Patu18122000
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/LokeshGola">
         <img src="https://avatars.githubusercontent.com/u/112959514?v=4" width="50" />
@@ -594,7 +566,6 @@
         LokeshGola
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/dilipsanapinb">
         <img src="https://avatars.githubusercontent.com/u/112867608?v=4" width="50" />
@@ -623,6 +594,7 @@
         nitishmandal01
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/kuvar-Shivam-Singh">
         <img src="https://avatars.githubusercontent.com/u/112858218?v=4" width="50" />
@@ -630,7 +602,6 @@
         kuvar-Shivam-Singh
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/faizan0505">
         <img src="https://avatars.githubusercontent.com/u/112837629?v=4" width="50" />
@@ -659,6 +630,7 @@
         akash-singha-3558
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/ShubhangiSisodia">
         <img src="https://avatars.githubusercontent.com/u/112805297?v=4" width="50" />
@@ -666,7 +638,6 @@
         ShubhangiSisodia
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/ALEXANDREGBAMELE">
         <img src="https://avatars.githubusercontent.com/u/112797022?v=4" width="50" />
@@ -695,6 +666,7 @@
         rajesh1028
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/mdzahidhaider">
         <img src="https://avatars.githubusercontent.com/u/112765419?v=4" width="50" />
@@ -702,7 +674,6 @@
         mdzahidhaider
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Akash-376">
         <img src="https://avatars.githubusercontent.com/u/112763866?v=4" width="50" />
@@ -731,6 +702,7 @@
         faisalpinitod
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/RAJKUMARSHRIVASH">
         <img src="https://avatars.githubusercontent.com/u/112757212?v=4" width="50" />
@@ -738,7 +710,6 @@
         RAJKUMARSHRIVASH
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Yuvraj1307">
         <img src="https://avatars.githubusercontent.com/u/112754852?v=4" width="50" />
@@ -767,6 +738,7 @@
         asifpatel068
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/ovaisazmi">
         <img src="https://avatars.githubusercontent.com/u/112754578?v=4" width="50" />
@@ -774,7 +746,6 @@
         ovaisazmi
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/princekr0722">
         <img src="https://avatars.githubusercontent.com/u/112754559?v=4" width="50" />
@@ -803,6 +774,7 @@
         abhishekyalla0709
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/deepausahukar7">
         <img src="https://avatars.githubusercontent.com/u/112754456?v=4" width="50" />
@@ -810,7 +782,6 @@
         deepausahukar7
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/abhishek1494k">
         <img src="https://avatars.githubusercontent.com/u/112754448?v=4" width="50" />
@@ -839,6 +810,7 @@
         Surya0297
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/shalugupta5">
         <img src="https://avatars.githubusercontent.com/u/112753764?v=4" width="50" />
@@ -846,7 +818,6 @@
         shalugupta5
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Sharath7104">
         <img src="https://avatars.githubusercontent.com/u/112753751?v=4" width="50" />
@@ -875,6 +846,7 @@
         jadaun-sahab
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/sainRaghuveer">
         <img src="https://avatars.githubusercontent.com/u/112657812?v=4" width="50" />
@@ -882,7 +854,6 @@
         sainRaghuveer
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/prathmesh49">
         <img src="https://avatars.githubusercontent.com/u/112652930?v=4" width="50" />
@@ -911,6 +882,7 @@
         Ersoy46
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/9802HEMENSAN">
         <img src="https://avatars.githubusercontent.com/u/111531676?v=4" width="50" />
@@ -918,7 +890,6 @@
         9802HEMENSAN
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Manthanpelne">
         <img src="https://avatars.githubusercontent.com/u/111408525?v=4" width="50" />
@@ -947,6 +918,7 @@
         sanketmalaviya
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/rapint">
         <img src="https://avatars.githubusercontent.com/u/111033049?v=4" width="50" />
@@ -954,7 +926,6 @@
         rapint
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/geomachine">
         <img src="https://avatars.githubusercontent.com/u/110350034?v=4" width="50" />
@@ -983,6 +954,7 @@
         malikhakeem
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/tarrypotter">
         <img src="https://avatars.githubusercontent.com/u/109096999?v=4" width="50" />
@@ -990,7 +962,6 @@
         tarrypotter
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/IamTheSadik">
         <img src="https://avatars.githubusercontent.com/u/108882586?v=4" width="50" />
@@ -1019,6 +990,7 @@
         im-vishalanand
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/MathBergamo">
         <img src="https://avatars.githubusercontent.com/u/108043388?v=4" width="50" />
@@ -1026,7 +998,6 @@
         MathBergamo
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/nishantkmr97">
         <img src="https://avatars.githubusercontent.com/u/108016099?v=4" width="50" />
@@ -1055,6 +1026,7 @@
         MoeinDeveloper92
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/XCBA">
         <img src="https://avatars.githubusercontent.com/u/107749581?v=4" width="50" />
@@ -1062,7 +1034,6 @@
         XCBA
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/iamsandralima">
         <img src="https://avatars.githubusercontent.com/u/107657763?v=4" width="50" />
@@ -1091,6 +1062,7 @@
         Vishal6300
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/sumitkprasad123">
         <img src="https://avatars.githubusercontent.com/u/107460715?v=4" width="50" />
@@ -1098,7 +1070,6 @@
         sumitkprasad123
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Shivam-1143">
         <img src="https://avatars.githubusercontent.com/u/107460400?v=4" width="50" />
@@ -1127,6 +1098,7 @@
         UmerAhmad9126
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/malonicester">
         <img src="https://avatars.githubusercontent.com/u/107020992?v=4" width="50" />
@@ -1134,7 +1106,6 @@
         malonicester
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/danielfragareis">
         <img src="https://avatars.githubusercontent.com/u/106912659?v=4" width="50" />
@@ -1163,6 +1134,7 @@
         akashkumar124
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Deepaksharma-39">
         <img src="https://avatars.githubusercontent.com/u/105967703?v=4" width="50" />
@@ -1170,7 +1142,6 @@
         Deepaksharma-39
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/amanvermai30">
         <img src="https://avatars.githubusercontent.com/u/105967008?v=4" width="50" />
@@ -1190,13 +1161,6 @@
         <img src="https://avatars.githubusercontent.com/u/105512282?v=4" width="50" />
         <br />
         lovelyBestDev
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/joestarChan">
-        <img src="https://avatars.githubusercontent.com/u/105496335?v=4" width="50" />
-        <br />
-        joestarChan
       </a>
     </td>
     <td width="150" align="center">
